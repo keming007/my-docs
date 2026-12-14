@@ -1,0 +1,10 @@
+site_name: 开源软件开发课程文档
+site_description: 基于MkDocs Material搭建的实验文档
+theme:
+  name: material
+
+nav:
+  - 首页: index.md
+  - 关于: about.md
+  - 使用指南: guide.md
+  - API参考: api.md
